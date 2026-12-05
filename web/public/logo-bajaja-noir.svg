@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="Smart Mobility 501">
+  <title>Smart Mobility 501</title>
+  <!-- Traînées de vitesse -->
+  <g fill="#000000">
+    <path d="M5 33 H44 L40 40 H1 Z"/>
+    <path d="M13 46 H44 L40 53 H9 Z"/>
+    <path d="M21 59 H44 L40 66 H17 Z"/>
+  </g>
+  <!-- Carré arrondi -->
+  <rect x="38" y="14" width="72" height="72" rx="12" fill="#000000"/>
+  <!-- Bajaja de profil, roulant vers la droite -->
+  <!-- toit (capote) avec visière avant -->
+  <path fill="#FFFFFF" d="M45 36 Q45 27 54 26 L94 24 Q101 24 101 30 L101 32 Q101 33 99 33 L53 33 L53 37 Z"/>
+  <!-- caisse arrière (passagers) -->
+  <path fill="#FFFFFF" d="M45 34 L52 34 L52 52 Q62 48 72 52 L72 34 L77.5 34 L77.5 66.5 L45 66.5 Z"/>
+  <!-- montant avant + pare-brise -->
+  <path fill="#FFFFFF" d="M87 32.5 L92 32.5 L95.5 48.5 L90 48.5 Z"/>
+  <!-- nez avant (carénage) -->
+  <path fill="#FFFFFF" d="M75 46.5 L93 46.5 Q101 49 104 58 Q105 62 103 64 L99 66 L75 66 Z"/>
+  <!-- bande turquoise -->
+  <path fill="#FFFFFF" d="M45 58 L104.5 58 Q105 60 104.6 61.5 L45 61.5 Z"/>
+  <!-- roue arrière -->
+  <circle cx="58" cy="68" r="9" fill="#000000"/>
+  <circle cx="58" cy="68" r="6" fill="#FFFFFF"/>
+  <circle cx="58" cy="68" r="2.2" fill="#000000"/>
+  <!-- roue avant (plus petite, sous le nez) -->
+  <circle cx="95" cy="69" r="7" fill="#000000"/>
+  <circle cx="95" cy="69" r="4.5" fill="#FFFFFF"/>
+  <circle cx="95" cy="69" r="1.8" fill="#000000"/>
+  <!-- phare -->
+  <circle cx="101.5" cy="54" r="1.8" fill="#FFFFFF"/>
+</svg>

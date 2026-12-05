@@ -1,0 +1,246 @@
+[
+  {
+    "rule": "duplicate_plate",
+    "plates": [
+      "TMV 8947-C",
+      "TMV8947C"
+    ],
+    "explication": "même immatriculation enregistrée deux fois avec une écriture différente"
+  },
+  {
+    "rule": "duplicate_plate",
+    "plates": [
+      "TMV 5589-B",
+      "TMV 5589 B"
+    ],
+    "explication": "même immatriculation enregistrée deux fois avec une écriture différente"
+  },
+  {
+    "rule": "duplicate_plate",
+    "plates": [
+      "TMV 9496-C",
+      "TMV9496C"
+    ],
+    "explication": "même immatriculation enregistrée deux fois avec une écriture différente"
+  },
+  {
+    "rule": "duplicate_plate",
+    "plates": [
+      "TMV 2768-D",
+      "tmv-2768-d"
+    ],
+    "explication": "même immatriculation enregistrée deux fois avec une écriture différente"
+  },
+  {
+    "rule": "duplicate_plate",
+    "plates": [
+      "TMV 9981-A",
+      "tmv-9981-a"
+    ],
+    "explication": "même immatriculation enregistrée deux fois avec une écriture différente"
+  },
+  {
+    "rule": "duplicate_plate",
+    "plates": [
+      "TMV 9106-B",
+      "tmv-9106-b"
+    ],
+    "explication": "même immatriculation enregistrée deux fois avec une écriture différente"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Manitra Ravelomanana",
+      "Mnitra Ravelomanana"
+    ],
+    "phone": "034 97 819 35",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Jean Razakaboana",
+      "Razakaboana Jean"
+    ],
+    "phone": "032 59 231 86",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Faly Rabemananjara",
+      "FALY RABEMANANJARA"
+    ],
+    "phone": "038 42 323 79",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Koto Ratsimbazafy",
+      "KOTO RATSIMBAZAFY"
+    ],
+    "phone": "038 52 334 19",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Ony Miora Rafanomezantsoa",
+      "ONY MIORA RAFANOMEZANTSOA"
+    ],
+    "phone": "032 40 198 26",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Manitra Marie Rabearivelo",
+      "Mnitra Marie Rabearivelo"
+    ],
+    "phone": "038 40 293 53",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Liva Rafaliarison",
+      "LIVA RAFALIARISON"
+    ],
+    "phone": "038 79 256 67",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "duplicate_owner",
+    "names": [
+      "Tiana Rasolonjatovo",
+      "Rasolonjatovo Tiana"
+    ],
+    "phone": "033 97 876 97",
+    "explication": "même personne enregistrée deux fois (nom écrit autrement, même téléphone)"
+  },
+  {
+    "rule": "driver_multiple_vehicles",
+    "plates": [
+      "CP 6929",
+      "TMV8947C"
+    ],
+    "explication": "le même conducteur est déclaré sur deux véhicules à la fois"
+  },
+  {
+    "rule": "driver_multiple_vehicles",
+    "plates": [
+      "CP 5624",
+      "CP 3156"
+    ],
+    "explication": "le même conducteur est déclaré sur deux véhicules à la fois"
+  },
+  {
+    "rule": "driver_multiple_vehicles",
+    "plates": [
+      "CP 1641",
+      "TMV 2474-E"
+    ],
+    "explication": "le même conducteur est déclaré sur deux véhicules à la fois"
+  },
+  {
+    "rule": "driver_multiple_vehicles",
+    "plates": [
+      "CP 6522",
+      "TMV 2947-C"
+    ],
+    "explication": "le même conducteur est déclaré sur deux véhicules à la fois"
+  },
+  {
+    "rule": "driver_multiple_vehicles",
+    "plates": [
+      "TMV 8353-A",
+      "TMV 9645-E"
+    ],
+    "explication": "le même conducteur est déclaré sur deux véhicules à la fois"
+  },
+  {
+    "rule": "registration_in_future",
+    "plates": [
+      "TMV 7117-E"
+    ],
+    "explication": "date d'immatriculation postérieure à aujourd'hui"
+  },
+  {
+    "rule": "registration_in_future",
+    "plates": [
+      "TMV 9379-B"
+    ],
+    "explication": "date d'immatriculation postérieure à aujourd'hui"
+  },
+  {
+    "rule": "registration_in_future",
+    "plates": [
+      "TMV 9159-D"
+    ],
+    "explication": "date d'immatriculation postérieure à aujourd'hui"
+  },
+  {
+    "rule": "retired_but_moving",
+    "plates": [
+      "TMV 8220-C"
+    ],
+    "explication": "véhicule déclaré retiré mais position GPS récente en circulation"
+  },
+  {
+    "rule": "retired_but_moving",
+    "plates": [
+      "TMV 8311-A"
+    ],
+    "explication": "véhicule déclaré retiré mais position GPS récente en circulation"
+  },
+  {
+    "rule": "retired_but_moving",
+    "plates": [
+      "TMV 4706-D"
+    ],
+    "explication": "véhicule déclaré retiré mais position GPS récente en circulation"
+  },
+  {
+    "rule": "gps_out_of_area",
+    "plates": [
+      "CP 9231"
+    ],
+    "explication": "position hors de Toamasina (Antananarivo)"
+  },
+  {
+    "rule": "gps_out_of_area",
+    "plates": [
+      "CP 0767"
+    ],
+    "explication": "position hors de Toamasina (Mahajanga)"
+  },
+  {
+    "rule": "gps_out_of_area",
+    "plates": [
+      "CP 2865"
+    ],
+    "explication": "position hors de Toamasina (en mer)"
+  },
+  {
+    "rule": "gps_speed_impossible",
+    "plates": [
+      "CP 4505"
+    ],
+    "explication": "vitesse impossible pour un cyclo-pousse"
+  },
+  {
+    "rule": "gps_speed_impossible",
+    "plates": [
+      "CP 2253"
+    ],
+    "explication": "vitesse impossible pour un cyclo-pousse"
+  },
+  {
+    "rule": "gps_speed_impossible",
+    "plates": [
+      "CP 9095"
+    ],
+    "explication": "vitesse impossible pour un cyclo-pousse"
+  }
+]

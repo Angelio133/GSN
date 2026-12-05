@@ -1,0 +1,7 @@
+transformers>=4.45,<5
+numpy<2
+scipy
+fastapi
+uvicorn[standard]
+safetensors
+sentencepiece

@@ -1,0 +1,70 @@
+# Smart Mobility 501 — lancement local
+#   cp .env.example .env   (puis changer les secrets)
+#   docker compose up -d --build
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./infra/db/init.sql:/docker-entrypoint-initdb.d/20-extensions.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER} -d ${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    # Port exposé uniquement en local pour les outils (DBeaver, psql).
+    ports:
+      - "127.0.0.1:5432:5432"
+
+  api:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      # Voix malagasy : service tts ci-dessous (joignable seulement dans le réseau Docker)
+      TTS_PROVIDER: http
+      TTS_URL: http://tts:8001
+      # Base Supabase si DATABASE_URL est rempli dans .env, sinon la base locale (conteneur db)
+      DATABASE_URL: ${DATABASE_URL:-postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}}
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      # Code monté en direct : rechargement automatique + migrations écrites sur votre disque
+      - ./backend:/app
+      - ./infra/keys:/app/keys:ro
+    ports:
+      - "8000:8000"
+
+  # Synthèse vocale malagasy (MMS-TTS-MLG, CPU). Modèle à placer dans
+  # services/tts-mlg/models/mms-tts-mlg/mms-tts-mlg/ (config.json, model.safetensors, vocab.json...)
+  tts:
+    build: ./services/tts-mlg
+    restart: unless-stopped
+    environment:
+      PYTHONUNBUFFERED: "1"
+      OMP_NUM_THREADS: "2"
+      MKL_NUM_THREADS: "2"
+    volumes:
+      - ./services/tts-mlg/models/mms-tts-mlg:/app/models/mms-tts-mlg:ro
+    # Port local uniquement, pour tester : http://localhost:8001/docs
+    ports:
+      - "127.0.0.1:8001:8001"
+
+  # Web admin buildé et servi par Nginx (relaie /api vers l'API) : http://localhost:8080
+  # En développement, préférer `pnpm dev` dans web/ (http://localhost:5173, rechargement à chaud).
+  web:
+    build: ./web
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
+
+volumes:
+  db_data:

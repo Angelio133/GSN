@@ -1,0 +1,36 @@
+[project]
+name = "sm501-backend"
+version = "0.1.0"
+description = "Smart Mobility 501 — API de gouvernance du transport urbain de Toamasina"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<0.120",
+    "uvicorn[standard]>=0.30",
+    "sqlalchemy>=2.0.30",
+    "psycopg[binary]>=3.2",
+    "alembic>=1.13",
+    "geoalchemy2>=0.15",
+    "shapely>=2.0",
+    "pydantic>=2.7",
+    "pydantic-settings>=2.3",
+    "email-validator>=2.1",
+    "argon2-cffi>=23.1",
+    "pyjwt>=2.8",
+    "cryptography>=42",
+    "qrcode[pil]>=7.4",
+    "python-multipart>=0.0.9",
+    # Données et apprentissage automatique (pipeline et modèle de l'équipe data)
+    "pandas>=2.2",
+    "numpy>=1.26",
+    "scikit-learn>=1.5",
+    "joblib>=1.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "httpx>=0.27",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+env
+__pycache__
+*.pyc
+.git
+.ipynb_checkpointsmodels
+.git

@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Smart Mobility 501",
+    "slug": "smart-mobility-501",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "mg.toamasina.sm501"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-sqlite",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "L'appareil photo sert uniquement à lire les QR codes des véhicules."
+        }
+      ]
+    ],
+    "scheme": "sm501",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}

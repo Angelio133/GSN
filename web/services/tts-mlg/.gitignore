@@ -1,0 +1,4 @@
+env
+.safetensors
+models/
+.DS_Store

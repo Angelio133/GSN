@@ -1,0 +1,29 @@
+# Secrets
+.env
+infra/keys/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# JS
+node_modules/
+dist/
+.expo/
+web-build/
+
+# Données lourdes
+infra/tiles/*.pmtiles
+ml/artifacts/*.cbm
+ml/artifacts/*.joblib
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Modèle TTS (téléchargé à part, ~150 Mo)
+services/tts-mlg/models/
